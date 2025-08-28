@@ -4,7 +4,7 @@
 
 - Name: Nicholas Guevara
 - Student ID: 002 85 1974
-- Repository Link: to be added
+- Repository Link: https://github.com/nguevara00/dictionary-benchmark
 
 ## Collaboration and Sources
 
